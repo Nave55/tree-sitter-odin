@@ -155,7 +155,7 @@ module.exports = grammar({
       '"none"',
       '"system"',
       '"preserve/none"',
-      '"preserve/most',
+      '"preserve/most"',
       '"preserve/all"',
     ),
 

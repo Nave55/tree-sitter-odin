@@ -3003,18 +3003,6 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "CHOICE",
-          "members": [
-            {
-              "type": "SYMBOL",
-              "name": "tag"
-            },
-            {
-              "type": "BLANK"
-            }
-          ]
-        },
-        {
           "type": "STRING",
           "value": "for"
         },
@@ -7657,7 +7645,7 @@
                   },
                   {
                     "type": "PATTERN",
-                    "value": "[^)]*"
+                    "value": "\\w*"
                   },
                   {
                     "type": "STRING",
