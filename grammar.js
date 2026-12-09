@@ -154,6 +154,9 @@ module.exports = grammar({
       '"fast"',
       '"none"',
       '"system"',
+      '"preserve/none"',
+      '"preserve/most',
+      '"preserve/all"',
     ),
 
     overloaded_procedure_declaration: $ => seq(
@@ -565,7 +568,7 @@ module.exports = grammar({
     ),
 
     unary_expression: $ => prec.right(PREC.UNARY, seq(
-      field('operator', choice('+', '-', '~', '!', '&')),
+      field('operator', choice('+', '-', '~', '!', '&', '**')),
       field('argument', $.expression),
     )),
 

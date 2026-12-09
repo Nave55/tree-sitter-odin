@@ -619,6 +619,18 @@
         {
           "type": "STRING",
           "value": "\"system\""
+        },
+        {
+          "type": "STRING",
+          "value": "\"preserve/none\""
+        },
+        {
+          "type": "STRING",
+          "value": "\"preserve/most\""
+        },
+        {
+          "type": "STRING",
+          "value": "\"preserve/all\""
         }
       ]
     },
@@ -2991,6 +3003,18 @@
       "type": "SEQ",
       "members": [
         {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "tag"
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        },
+        {
           "type": "STRING",
           "value": "for"
         },
@@ -4016,6 +4040,10 @@
                 {
                   "type": "STRING",
                   "value": "&"
+                },
+                {
+                  "type": "STRING",
+                  "value": "**"
                 }
               ]
             }
@@ -7629,7 +7657,7 @@
                   },
                   {
                     "type": "PATTERN",
-                    "value": "\\w*"
+                    "value": "[^)]*"
                   },
                   {
                     "type": "STRING",
@@ -7794,5 +7822,5 @@
     "expression",
     "literal",
     "statement"
-  ]
-}
+  ],
+  "reserved": {}

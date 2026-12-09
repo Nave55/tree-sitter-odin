@@ -2725,6 +2725,10 @@
             "named": false
           },
           {
+            "type": "**",
+            "named": false
+          },
+          {
             "type": "+",
             "named": false
           },
@@ -2971,6 +2975,18 @@
     "named": false
   },
   {
+    "type": "\"preserve/all\"",
+    "named": false
+  },
+  {
+    "type": "\"preserve/most\"",
+    "named": false
+  },
+  {
+    "type": "\"preserve/none\"",
+    "named": false
+  },
+  {
     "type": "\"std\"",
     "named": false
   },
@@ -3040,6 +3056,10 @@
   },
   {
     "type": "*",
+    "named": false
+  },
+  {
+    "type": "**",
     "named": false
   },
   {
@@ -3196,7 +3216,8 @@
   },
   {
     "type": "block_comment",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "break",
@@ -3212,7 +3233,8 @@
   },
   {
     "type": "comment",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "continue",

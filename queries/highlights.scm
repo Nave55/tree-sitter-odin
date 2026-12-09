@@ -3,6 +3,7 @@
 [
   (calling_convention)
   (tag)
+  (build_tag)
 ] @preproc
 
 ; Includes
